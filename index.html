@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Structured Webpage</title>
+
+    <style>
+        /* TAG SELECTORS */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f0f2f5;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 10px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            text-align: center;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+            color: white;
+        }
+
+        section {
+            display: flex;
+            padding: 20px;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        /* CLASS SELECTOR */
+        .main-article {
+            background-color: #ffffff;
+            padding: 20px;
+            margin-right: 20px;
+            flex: 3;
+            border-radius: 10px;
+        }
+
+        /* ID SELECTOR */
+        #sidebar {
+            background-color: #dddddd;
+            padding: 20px;
+            flex: 1;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>My Website</h1>
+        <p>Welcome to my structured webpage</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </nav>
+
+    <section>
+        <article class="main-article">
+            <h2>Main Article</h2>
+            <p>
+                This is the main content of the page. It demonstrates the use of
+                HTML5 semantic elements and CSS styling including spacing,
+                background colors, and font design.
+            </p>
+        </article>
+
+        <aside id="sidebar">
+            <h3>Sidebar</h3>
+            <p>
+                This is additional information placed in the sidebar using the aside element.
+            </p>
+        </aside>
+    </section>
+
+    <footer>
+        <p>© 2026 My Website | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
